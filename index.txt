@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vernie Malongayon - Operations Supervisor</title>
+  <style>
+    /* Reset and base */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    a {
+      color: #007acc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    /* Container */
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2rem 3rem;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #222;
+    }
+    header p {
+      margin: 0.3rem 0 0;
+      font-size: 1.1rem;
+      color: #555;
+    }
+    /* Section Titles */
+    h2 {
+      border-bottom: 2px solid #007acc;
+      padding-bottom: 0.3rem;
+      margin-bottom: 1rem;
+      color: #007acc;
+    }
+    /* About Me */
+    #about {
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+    /* Work Experience */
+    .job {
+      margin-bottom: 1.8rem;
+    }
+    .job h3 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: #222;
+    }
+    .job .company {
+      font-weight: 600;
+      color: #555;
+      margin-bottom: 0.2rem;
+    }
+    .job .dates {
+      font-style: italic;
+      color: #777;
+      margin-bottom: 0.5rem;
+    }
+    .job ul {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+    /* Education */
+    #education p {
+      margin: 0.3rem 0;
+    }
+    /* Skills and Tools */
+    .skills-list, .tools-list, .interests-list, .task-list {
+      list-style: disc inside;
+      margin: 0 0 1rem 0;
+      padding-left: 0;
+    }
+    /* Contact */
+    #contact {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 1rem;
+      color: #555;
+    }
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem 1.5rem;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Vernie Malongayon</h1>
+      <p>Operations Supervisor</p>
+      <p><a href="mailto:vernie.malongayon@gmail.com">vernie.malongayon@gmail.com</a></p>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        With over a decade of combined experience in operations and team leadership, I bring a strong track record of managing frontline teams to meet and exceed performance targets in fast-paced environments. I specialize in intraday management, ensuring effective workload distribution, real-time queue monitoring, and swift issue resolution to maintain service level agreements. My leadership style is rooted in continuous coaching, performance development, and data-driven decision-making. Committed to fostering accountability and growth, I align team performance with organizational goals and create a culture centered on results and operational excellence.
+      </p>
+    </section>
+
+    <section id="work">
+      <h2>Work Experience</h2>
+
+      <div class="job">
+        <h3>Operations Supervisor</h3>
+        <p class="company">Asurion Philippines</p>
+        <p class="dates">August 2020 - April 2025</p>
+        <ul>
+          <li>Managed technical support and sales operations for a telecommunications account.</li>
+          <li>Led coaching and development initiatives to enhance agent performance and skills, resulting in being named Coach of the Quarter twice.</li>
+          <li>Created and maintained performance reports to track metrics, address outliers, and support data-driven decisions.</li>
+          <li>Generated actionable insights resulting in an average 2% to 5% performance increment on sales performance.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Operations Supervisor</h3>
+        <p class="company">IQOR Philippines</p>
+        <p class="dates">March 2018 - February 2020</p>
+        <ul>
+          <li>Managed customer service operations for a telecommunications account.</li>
+          <li>Completed two leadership development programs, including AT&T Leadership Academy and Strategic Performance Coaching.</li>
+          <li>Served as cluster point of contact, leading checkpoints, overseeing intraday management, generating performance reports, and collaborating with clients and senior leadership to drive results.</li>
+          <li>Achieved top cluster for a whole quarter; initiatives resulted in a 5% increase in customer satisfaction performance.</li>
+          <li>Prepared and attended weekly and monthly business reviews to present performance insights and action plans.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Product Specialist Trainer</h3>
+        <p class="company">Transcom Worldwide International</p>
+        <p class="dates">October 2012 - March 2018</p>
+        <ul>
+          <li>Facilitated foundational and upskill training programs, maintaining a 93% average pass rate over two years through strict adherence to training handbook and standards.</li>
+          <li>Delivered performance coaching and conducted training needs analysis to align learning strategies with business goals.</li>
+          <li>Managed training logistics and generated performance reports to support data-driven decision-making.</li>
+          <li>Led team development and calibration sessions while serving as interim supervisor to ensure consistency in performance and delivery.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Agent (Technical Support & Customer Service)</h3>
+        <p class="company">Transcom Worldwide International</p>
+        <p class="dates">July 2010 - October 2012</p>
+        <ul>
+          <li>Served as technical support for English Telco Account, recognized as top agent.</li>
+          <li>Pioneered customer service on the same account, averaging 90% customer satisfaction.</li>
+          <li>Provided peer mentoring and knowledge sharing to new agents, contributing to faster ramp-up and stronger team performance.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>Technological Institute of the Philippines</strong></p>
+      <p>Bachelor’s Degree, Electrical Engineering</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills & Expertise</h2>
+      <ul class="skills-list">
+        <li>Intraday Management</li>
+        <li>Coaching and Feedback</li>
+        <li>Business Review & Performance Reporting</li>
+        <li>Cross-Functional Coordination</li>
+        <li>Process Mapping and Improvement</li>
+        <li>Customer Service and Sales</li>
+        <li>Schedule Management & Meeting Facilitation</li>
+        <li>Technical Support</li>
+        <li>Data Analysis & Project Management</li>
+      </ul>
+    </section>
+
+    <section id="tools">
+      <h2>Tools & Technologies</h2>
+      <ul class="tools-list">
+        <li>Alvaria, Asana, ChatGPT, CRM</li>
+        <li>Doodle, Gamma App</li>
+        <li>Google Workspace (Calendar, Docs, Mail, Meet, Sheets, Slides)</li>
+        <li>Microsoft Office Suite (Excel, Outlook, PowerPoint, CoPilot)</li>
+        <li>Notebook LM, Notion, Zoom</li>
+      </ul>
+    </section>
+
+    <section id="interests">
+      <h2>Interests & Additional Expertise</h2>
+      <ul class="interests-list">
+        <li>Forex Trading & Market Analysis</li>
+        <li>Music</li>
+        <li>Information Research</li>
+        <li>Document and Slide Deck Preparation</li>
+        <li>Administrative and Communication</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:vernie.malongayon@gmail.com">vernie.malongayon@gmail.com</a></p>
+      <p>Location: Silang, Cavite, Philippines</p>
+    </section>
+
+    <footer>
+      <p>© 2024 Vernie Malongayon. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
